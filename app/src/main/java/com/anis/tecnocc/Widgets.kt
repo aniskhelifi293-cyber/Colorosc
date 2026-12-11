@@ -130,7 +130,7 @@ class GlassTile(
     }
 
     fun refreshState() {
-        lit = try { act?.get() == true } catch (_: Throwable) { false }
+        lit = try { act?.get?.invoke() == true } catch (_: Throwable) { false }
     }
 
     override fun applyStyle() {
