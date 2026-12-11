@@ -1,0 +1,3 @@
+-keep class com.anis.tecnocc.MainHook { *; }
+-keepattributes *Annotation*,Signature,InnerClasses
+-dontwarn de.robv.android.xposed.**
